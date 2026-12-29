@@ -1,16 +1,24 @@
-## Hi there 👋
+# Ramya Dharshini S
 
-<!--
-**RamyaDharshiniS/RamyaDharshiniS** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am an engineering undergraduate pursuing B.Tech in Computer Science and Engineering (Data Science) at Dayananda Sagar University.
 
-Here are some ideas to get you started:
+I am interested in exploring different areas of technology and improving my technical skills through learning and practical projects. I enjoy working on new ideas, experimenting with technologies and gaining hands-on experience.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Skills
+
+- **Programming Languages:** Python, SQL
+- **Web Development:** HTML, CSS, JavaScript
+- **Data Analytics:** Excel, PowerBI, Tableau
+- **AI and Machine Learning:** Machine Learning, Deep Learning
+- **Cloud Computing:** AWS
+
+### Certifications
+
+- AWS Certified Cloud Practitioner
+- Deloitte Data Analytics
+- Simplilearn Deep Learning
+
+### Connect with Me
+
+- [LinkedIn](https://linkedin.com/in/ramya-dharshini)
+- [GitHub](https://github.com/RamyaDharshiniS)
